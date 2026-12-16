@@ -11,7 +11,6 @@ Welcome to my **TryHackMe Advent of Cyber 2026** repository! I will be solving t
 
 ## 📌 What's Here
 
-* **Opening / Case Study:** [`00-Opening-Case-Study/`](./00-Opening-Case-Study) — Digital Forensics Lab briefing (**Case File — 02-B**), clue tracking, and IoT containment notes.
 * **Daily Challenges:** New folders and write-ups will be added as each TryHackMe Advent of Cyber 2026 room is completed.
 
 ---
