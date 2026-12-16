@@ -4,6 +4,8 @@
 ![Stage](https://img.shields.io/badge/Stage-00%20%7C%20Opening%20Briefing-blue?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Clues%20Recovered-5%2F5-brightgreen?style=for-the-badge)
 
+![Case File 02-B Banner](case-file-02b-banner.png)
+
 
 
 ## 📌 Room Summary
